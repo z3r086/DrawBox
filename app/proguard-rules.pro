@@ -19,3 +19,15 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+compile_opt idl2
+
+; plot some data
+plot(myData)
+
+end
+compile_opt idl2
+
+; plot some data
+myplot = plot(myData)
+
+end

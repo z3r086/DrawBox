@@ -1,3 +1,4 @@
 {
-    "gitlens.keymap": "alternate"
+    "gitlens.keymap": "alternate",
+    "idf.adapterTargetName": "esp32c61"
 }
